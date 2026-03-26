@@ -35,9 +35,9 @@ class UserRepository:
         cursor = self.__connection.cursor()
         cursor.execute(
             '''
-            select id, username, password
-            from users
-            where username = ?
+            SELECT id, username, password
+            FROM users
+            WHERE username = ?
             ''', (username,)
         )
         user = cursor.fetchone()
